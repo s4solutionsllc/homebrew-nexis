@@ -1,6 +1,6 @@
 cask "nexis" do
-  version "2.15.0"
-  sha256 "d6fd6786847eb0ccf159feefc6212a1fca76eeef31a768032759f8c460046445"
+  version "2.16.0"
+  sha256 "b3a87b4cbeddbcbe4d90cf4aa74c553dc2e63defeba641a24da0c2797feaccb8"
 
   url "https://github.com/s4solutionsllc/Nexis/releases/download/v#{version}/Nexis-#{version}-macOS-arm64.brew.dmg"
   name "Nexis"
